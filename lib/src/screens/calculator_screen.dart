@@ -426,7 +426,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        label('CROSSFALL · LEFT AND RIGHT OF THE CENTRELINE'),
+        label('CROSSFALL'),
         const SizedBox(height: 10),
         ChoiceRow<SidesMode>(
           values: SidesMode.values,

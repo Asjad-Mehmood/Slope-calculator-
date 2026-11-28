@@ -67,10 +67,7 @@ class SignInScreen extends StatelessWidget {
                       else
                         SignInCard(
                           account: account,
-                          intro:
-                              'Sign in with your SurveyX Digital account, or create one for free. One account works '
-                              'on surveyxdigital.com and in all our programs. Opened from the Survey Toolkit, you\'re '
-                              'signed in already.',
+                          intro: 'One free account for surveyxdigital.com and all our programs.',
                         ),
                       const SizedBox(height: 18),
                       Text(

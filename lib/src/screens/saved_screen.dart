@@ -618,9 +618,7 @@ class _SignInCardState extends State<SignInCard> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Text(
-              widget.intro ??
-                  'Sign in to keep calculations in your account and open them on any device. The same '
-                      'account as Excel to KML and Traverse & Level.',
+              widget.intro ?? 'Sign in to keep your calculations on any device.',
               style: TextStyle(color: c.muted, height: 1.45),
             ),
             const SizedBox(height: 16),
