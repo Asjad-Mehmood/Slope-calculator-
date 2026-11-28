@@ -35,7 +35,10 @@ const typingWorks = (browserName) => browserName !== 'webkit';
 
 async function type(page, label, text) {
   await page.getByLabel(new RegExp(`(^|\\n)${label}$`)).first().click();
-  await page.keyboard.type(text);
+  // Flutter puts its own text input in place a moment after the click; keys sent before that, or
+  // too fast, can be lost (a password of "righ" then fails the sign-in)
+  await page.waitForTimeout(250);
+  await page.keyboard.type(text, { delay: 30 });
 }
 
 test('opens on the sign-in, and a wrong password says so', async ({ page, browserName }) => {
