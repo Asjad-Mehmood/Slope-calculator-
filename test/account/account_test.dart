@@ -447,7 +447,7 @@ void main() {
       await start(tester, Store.memory(), site.api());
       expect(signIn, findsOneWidget);
       expect(calculator, findsNothing);
-      expect(find.textContaining('Sign in with your SurveyX Digital account'), findsOneWidget);
+      expect(find.textContaining('One free account for surveyxdigital.com'), findsOneWidget);
 
       await tester.enterText(find.widgetWithText(TextField, 'Email'), 'sam@site.com');
       await tester.enterText(find.widgetWithText(TextField, 'Password'), 'right');

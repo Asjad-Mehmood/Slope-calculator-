@@ -8,10 +8,11 @@ const appPublisher = 'SurveyX Digital';
 const appVersion = String.fromEnvironment('APP_VERSION', defaultValue: '1.1.0');
 const websiteUrl = 'https://www.surveyxdigital.com';
 
-/// The logo's colours: deep navy with survey gold, the same family as Excel to KML and Traverse & Level.
+/// The SurveyX Digital colours, the same as Excel to KML and Traverse & Level: dark teal with
+/// high-visibility yellow.
 abstract final class BrandColors {
-  static const navy = Color(0xFF0A1A36);
-  static const navyLight = Color(0xFF17386B);
-  static const gold = Color(0xFFE9B949);
-  static const goldLight = Color(0xFFF7D774);
+  static const navy = Color(0xFF0B2A35);
+  static const navyLight = Color(0xFF1D4E5E);
+  static const gold = Color(0xFFFFD100);
+  static const goldLight = Color(0xFFFCD34D);
 }

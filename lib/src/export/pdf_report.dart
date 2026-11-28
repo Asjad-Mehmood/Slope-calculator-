@@ -12,13 +12,13 @@ import '../brand.dart';
 import '../calc/calc.dart';
 import 'report_data.dart';
 
-const _navy = PdfColor.fromInt(0xFF0A1A36);
-const _gold = PdfColor.fromInt(0xFFE2AE34);
-const _goldPale = PdfColor.fromInt(0xFFFBF1D9);
-const _soft = PdfColor.fromInt(0xFFF3F5F9);
-const _line = PdfColor.fromInt(0xFFD5DCE8);
-const _muted = PdfColor.fromInt(0xFF5A6A85);
-const _ink = PdfColor.fromInt(0xFF0E1B33);
+const _navy = PdfColor.fromInt(0xFF0B2A35);
+const _gold = PdfColor.fromInt(0xFFF59E0B);
+const _goldPale = PdfColor.fromInt(0xFFFEF3C7);
+const _soft = PdfColor.fromInt(0xFFF1F5F9);
+const _line = PdfColor.fromInt(0xFFE2E8F0);
+const _muted = PdfColor.fromInt(0xFF64748B);
+const _ink = PdfColor.fromInt(0xFF0F172A);
 const _fall = PdfColor.fromInt(0xFFB4442F);
 const _rise = PdfColor.fromInt(0xFF1C7C4A);
 

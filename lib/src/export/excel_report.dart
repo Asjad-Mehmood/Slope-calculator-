@@ -6,8 +6,8 @@ import 'package:excel/excel.dart';
 import '../calc/calc.dart';
 import 'report_data.dart';
 
-final _navy = ExcelColor.fromHexString('FF0A1A36');
-final _gold = ExcelColor.fromHexString('FFE9B949');
+final _navy = ExcelColor.fromHexString('FF0B2A35');
+final _gold = ExcelColor.fromHexString('FFFFD100');
 final _soft = ExcelColor.fromHexString('FFF3F5F9');
 final _line = ExcelColor.fromHexString('FFD5DCE8');
 
