@@ -429,7 +429,7 @@ class HeroResult extends StatelessWidget {
           Text(
             label.toUpperCase(),
             style: const TextStyle(
-              color: Color(0xFFB9C9E6),
+              color: Color(0xFFB7CED7),
               fontSize: 12,
               fontWeight: FontWeight.w700,
               letterSpacing: 1.2,
@@ -453,7 +453,7 @@ class HeroResult extends StatelessWidget {
           if (tag != null) ...[const SizedBox(height: 14), tag!],
           if (footer != null) ...[
             const SizedBox(height: 10),
-            Text(footer!, style: const TextStyle(color: Color(0xFFB9C9E6), fontSize: 12.5)),
+            Text(footer!, style: const TextStyle(color: Color(0xFFB7CED7), fontSize: 12.5)),
           ],
         ],
       ),

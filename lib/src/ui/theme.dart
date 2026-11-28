@@ -1,4 +1,4 @@
-// The look: the logo's navy and survey gold, light and dark, Inter for text and JetBrains Mono
+// The look: the SurveyX Digital dark teal and high-visibility yellow, as in Excel to KML, light and dark, Inter for text and JetBrains Mono
 // for staff readings. Both fonts ship inside the app, so it looks the same offline.
 import 'package:flutter/material.dart';
 
@@ -44,33 +44,33 @@ class SlopeColors extends ThemeExtension<SlopeColors> {
   final Color heroEnd;
 
   static const light = SlopeColors(
-    background: Color(0xFFF3F5F9),
+    background: Color(0xFFF1F5F9),
     card: Color(0xFFFFFFFF),
-    cardSoft: Color(0xFFF6F8FB),
-    line: Color(0xFFE1E6EF),
-    ink: Color(0xFF0E1B33),
-    muted: Color(0xFF5A6A85),
-    accent: Color(0xFFE2AE34),
-    onAccent: Color(0xFF1B1405),
-    rise: Color(0xFF1C7C4A),
-    fall: Color(0xFFB4442F),
+    cardSoft: Color(0xFFF8FAFC),
+    line: Color(0xFFE2E8F0),
+    ink: Color(0xFF0F172A),
+    muted: Color(0xFF64748B),
+    accent: Color(0xFFF59E0B),
+    onAccent: Color(0xFF171802),
+    rise: Color(0xFF047857),
+    fall: Color(0xFFDC2626),
     heroStart: BrandColors.navy,
     heroEnd: BrandColors.navyLight,
   );
 
   static const dark = SlopeColors(
-    background: Color(0xFF0A1322),
-    card: Color(0xFF111D33),
-    cardSoft: Color(0xFF16253F),
-    line: Color(0xFF233657),
-    ink: Color(0xFFEDF2FA),
-    muted: Color(0xFF98A9C6),
+    background: Color(0xFF071E26),
+    card: Color(0xFF0B2A35),
+    cardSoft: Color(0xFF0F3441),
+    line: Color(0xFF1F4552),
+    ink: Color(0xFFE2E8F0),
+    muted: Color(0xFF94A3B8),
     accent: BrandColors.gold,
-    onAccent: Color(0xFF1B1405),
-    rise: Color(0xFF5CCB8F),
-    fall: Color(0xFFF08A73),
-    heroStart: Color(0xFF17386B),
-    heroEnd: Color(0xFF1F4C8F),
+    onAccent: Color(0xFF171802),
+    rise: Color(0xFF34D399),
+    fall: Color(0xFFF87171),
+    heroStart: Color(0xFF134152),
+    heroEnd: BrandColors.navyLight,
   );
 
   @override
@@ -93,7 +93,7 @@ const tabular = [FontFeature.tabularFigures()];
 ThemeData buildTheme(Brightness brightness) {
   final c = brightness == Brightness.light ? SlopeColors.light : SlopeColors.dark;
   final scheme = ColorScheme.fromSeed(seedColor: BrandColors.navyLight, brightness: brightness).copyWith(
-    primary: brightness == Brightness.light ? BrandColors.navyLight : const Color(0xFF8DB4F5),
+    primary: brightness == Brightness.light ? BrandColors.navyLight : const Color(0xFF7CC4D6),
     onPrimary: brightness == Brightness.light ? Colors.white : BrandColors.navy,
     secondary: c.accent,
     onSecondary: c.onAccent,
